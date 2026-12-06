@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Stormglass provides a global marine and weather API delivering high-resolution forecasts, historical data, and environmental measurements for any coordinate on Earth. The platform aggregates data from multiple authoritative sources including NOAA, ECMWF, DWD, and others to provide weather point forecasts, marine data, tidal information, solar and astronomical data, biological oceanographic data, and elevation/bathymetry data. Used widely for maritime navigation, renewable energy forecasting, outdoor activity planning, and environmental monitoring applications.
+Stormglass offers a comprehensive global marine and weather data platform delivering high‑resolution forecasts, historical observations, and a wide range of environmental measurements for any coordinate on Earth. By aggregating authoritative sources such as NOAA, ECMWF, DWD, and others, it provides point forecasts, marine conditions, tidal information, solar and astronomical data, biological oceanographic metrics, and elevation/bathymetry data. The service supports maritime navigation, renewable energy forecasting, outdoor activity planning, environmental monitoring, and research use cases, enabling developers to integrate reliable weather and ocean data into applications across industries.
 
 **Areas:** Astronomy · Bio · Climate · Elevation · Forecasting · Marine · Ocean · Solar · Tides · Weather · Wind
 
@@ -74,9 +74,6 @@ Everything profiled for Stormglass is published on APIs.io rather than in this r
 
 ### APIs (11)
 
-- [Stormglass Astronomy API](https://apis.io/apis/stormglass/stormglass-astronomy-api/) — Solar and lunar astronomical data including sunrise, sunset, moon phases
-- [Stormglass Bio API](https://apis.io/apis/stormglass/stormglass-bio-api/) — Biological and oceanographic data including chlorophyll and nutrients
-- [Stormglass Elevation API](https://apis.io/apis/stormglass/stormglass-elevation-api/) — Global elevation and bathymetry data
 - [Stormglass Marine API](https://apis.io/apis/stormglass/stormglass-marine-api/) — Marine environment data including waves, currents, and water temperature
 - [Stormglass Solar API](https://apis.io/apis/stormglass/stormglass-solar-api/) — Solar radiation and UV index data
 - [Stormglass Tides API](https://apis.io/apis/stormglass/stormglass-tides-api/) — Tidal data including extremes, sea level, and tide station listings
@@ -85,6 +82,9 @@ Everything profiled for Stormglass is published on APIs.io rather than in this r
 - [Stormglass Historical Weather API](https://apis.io/apis/stormglass/stormglass-historical-weather-api/) — The Historical Weather API from Stormglass, for historical weather.
 - [Stormglass Tide API](https://apis.io/apis/stormglass/stormglass-tide-api/) — The Tide API from Stormglass, for tide.
 - [Stormglass Weather Forecast API](https://apis.io/apis/stormglass/stormglass-weather-forecast-api/) — The Weather Forecast API from Stormglass, for weather forecast.
+- [Stormglass Astronomy API](https://apis.io/apis/stormglass/stormglass-astronomy-api/) — The Astronomy API from Stormglass — 1 operation(s) for astronomy.
+- [Stormglass Bio API](https://apis.io/apis/stormglass/stormglass-bio-api/) — The Bio API from Stormglass — 1 operation(s) for bio.
+- [Stormglass Elevation API](https://apis.io/apis/stormglass/stormglass-elevation-api/) — Global elevation and bathymetry data
 
 ### Published properties
 
@@ -96,7 +96,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Stormglass Agentic Access](https://apis.io/agentic-access/stormglass/stormglass-agentic-access/)
 
-#### JSON Schema (8)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
@@ -105,7 +105,9 @@ The data models the API reads and writes.
 - [HistoricalData](https://apis.io/schemas/stormglass/stormglass-historical-data/)
 - [Meta](https://apis.io/schemas/stormglass/stormglass-meta/)
 - [SolarData](https://apis.io/schemas/stormglass/stormglass-solar-data/)
+- [TideExtreme](https://apis.io/schemas/stormglass/stormglass-tide-extreme/)
 - [Tide Extremes Response](https://apis.io/schemas/stormglass/stormglass-tide-extremes/)
+- [TideSeaLevel](https://apis.io/schemas/stormglass/stormglass-tide-sea-level/)
 - [WeatherData](https://apis.io/schemas/stormglass/stormglass-weather-data/)
 - [Weather Point Response](https://apis.io/schemas/stormglass/stormglass-weather-point/)
 
