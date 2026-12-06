@@ -72,7 +72,7 @@ Stormglass provides a global marine and weather API delivering high-resolution f
 
 Everything profiled for Stormglass is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/stormglass/](https://apis.io/providers/stormglass/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (11)
 
 - [Stormglass Astronomy API](https://apis.io/apis/stormglass/stormglass-astronomy-api/) — Solar and lunar astronomical data including sunrise, sunset, moon phases
 - [Stormglass Bio API](https://apis.io/apis/stormglass/stormglass-bio-api/) — Biological and oceanographic data including chlorophyll and nutrients
@@ -81,6 +81,10 @@ Everything profiled for Stormglass is published on APIs.io rather than in this r
 - [Stormglass Solar API](https://apis.io/apis/stormglass/stormglass-solar-api/) — Solar radiation and UV index data
 - [Stormglass Tides API](https://apis.io/apis/stormglass/stormglass-tides-api/) — Tidal data including extremes, sea level, and tide station listings
 - [Stormglass Weather API](https://apis.io/apis/stormglass/stormglass-weather-api/) — Point weather forecasts and historical weather data
+- [Stormglass Elevation & Bathymetry API](https://apis.io/apis/stormglass/stormglass-elevation-bathymetry-api/) — The Elevation & Bathymetry API from Stormglass, for elevation & bathymetry.
+- [Stormglass Historical Weather API](https://apis.io/apis/stormglass/stormglass-historical-weather-api/) — The Historical Weather API from Stormglass, for historical weather.
+- [Stormglass Tide API](https://apis.io/apis/stormglass/stormglass-tide-api/) — The Tide API from Stormglass, for tide.
+- [Stormglass Weather Forecast API](https://apis.io/apis/stormglass/stormglass-weather-forecast-api/) — The Weather Forecast API from Stormglass, for weather forecast.
 
 ### Published properties
 
@@ -92,11 +96,17 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Stormglass Agentic Access](https://apis.io/agentic-access/stormglass/stormglass-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
+- [AstronomyData](https://apis.io/schemas/stormglass/stormglass-astronomy-data/)
+- [BioData](https://apis.io/schemas/stormglass/stormglass-bio-data/)
+- [HistoricalData](https://apis.io/schemas/stormglass/stormglass-historical-data/)
+- [Meta](https://apis.io/schemas/stormglass/stormglass-meta/)
+- [SolarData](https://apis.io/schemas/stormglass/stormglass-solar-data/)
 - [Tide Extremes Response](https://apis.io/schemas/stormglass/stormglass-tide-extremes/)
+- [WeatherData](https://apis.io/schemas/stormglass/stormglass-weather-data/)
 - [Weather Point Response](https://apis.io/schemas/stormglass/stormglass-weather-point/)
 
 #### JSON Structure (1)
@@ -159,11 +169,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Stormglass Authentication](https://apis.io/security/stormglass/stormglass-authentication/)
 - [Stormglass Domain Security](https://apis.io/security/stormglass/stormglass-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Stormglass Plans Pricing](https://apis.io/plans/stormglass/stormglass-plans-pricing/)
+- [Stormglass Price Estimates](https://apis.io/plans/stormglass/stormglass-price-estimates/)
 
 #### Rate limits (1)
 
@@ -186,22 +197,21 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://stormglass.io/pricing)
 - [Blog](https://stormglass.io/blog)
 - [Terms of service](https://stormglass.io/terms-and-conditions/)
-- [Privacy policy](https://stormglass.io/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 39.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 60.5 |
+| Contract quality | 67.9 |
 | Contract governance | 13.6 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 25.0 |
-| Access clarity | 42.1 |
+| Access clarity | 66.0 |
 
-**Agent readiness 21.8** — agent-aware
+**Agent readiness 27.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -211,7 +221,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -226,8 +236,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stormglass/](https://apis.io/providers/stormglass/).
 
